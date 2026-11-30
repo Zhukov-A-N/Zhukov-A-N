@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Aleksandr! 👋
 
-<!--
-**Zhukov-A-N/Zhukov-A-N** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Engineer | SQL & PostgreSQL
 
-Here are some ideas to get you started:
+I'm currently studying Data Engineering at Karpov Courses and transitioning into tech after 6+ years in animation production management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Based in Buenos Aires, Argentina
+
+### 🛠 Technical Skills
+
+- **SQL:** JOINs, aggregations, subqueries, CTEs, views, transactions
+- **PostgreSQL:** relational databases, functions, triggers, JSON processing
+- **Linux & Bash:** command-line fundamentals
+- **Tools:** DBeaver
+
+### 📚 Currently Learning
+
+- Advanced PostgreSQL
+- Database design and data modeling
+- ETL / ELT fundamentals
+
+### 💼 Professional Background
+
+Previously worked as a Line Producer on animation projects including *The Fixies*, *Multipelki*, and *Tugan Batyr*.
+
+Experienced in managing production pipelines, coordinating cross-functional teams, and optimizing workflows.
+
+### 🎯 Career Goal
+
+Building practical Data Engineering skills and preparing for my first technical role in an international team.
+
+### 🚀 Projects
+
+Personal SQL and PostgreSQL projects will be added as I progress through my studies.
